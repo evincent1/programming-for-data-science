@@ -38,3 +38,7 @@ python demo_synthetic.py
 ---
 Maintained by Eryka Vincent, MSHI, PMP®. Private repository: restricted-access technical evidence.
 This documentation was organized with AI assistance (Claude) in December 2026 from existing project materials.
+
+## Presentation files
+
+[PowerPoint](presentations/pds-executive-presentation.pptx) | [PDF](presentations/pds-executive-presentation.pdf) | [Folder](presentations/)
