@@ -1,6 +1,8 @@
 """Synthetic-data demonstration of techniques used in the project.
 No course data, instructions or assignment solution is included. All numbers are generated."""
+
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
@@ -31,8 +33,10 @@ leased = leased_wide.melt(id_vars="PropertyID", var_name="Month", value_name="Pe
 for t in (expense, leased):
     t["Month"] = pd.PeriodIndex(t["Month"], freq="M")
 merged = expense.merge(leased, on=["PropertyID", "Month"], how="left").merge(cpi, on="Month", how="left")
-assert len(merged) == len(expense), "join must not duplicate rows"
-assert merged[["CPI", "PercentLeased"]].notna().all().all(), "every row should match"
+if len(merged) != len(expense):
+    raise ValueError("join must not duplicate rows")
+if merged[["CPI", "PercentLeased"]].isna().any().any():
+    raise ValueError("every row should match")
 print("rows:", len(merged), "columns:", list(merged.columns))
 
 # Explore
