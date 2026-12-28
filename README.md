@@ -1,5 +1,9 @@
 # Programming for Data Science: retail property expense analysis
 
+| Type | Status | Data | Public release |
+|---|---|---|---|
+| Academic project | Academic, with a runnable demo | Synthetic only | Candidate, after owner review |
+
 ## Overview and objectives
 Graduate team project (COP 6284, University of North Florida, Spring 2025, team of three) on monthly operating expenses across a portfolio of retail properties. Questions: how do location, size and occupancy relate to expenses; is there seasonality; can economic indicators help forecast?
 
@@ -27,6 +31,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, scikit-learn, X
 pip install -r requirements.txt
 python demo_synthetic.py
 ```
+Tested with Python 3.13.
 
 ## Limitations and lessons learned
 - **The project's modeling cells ran on placeholder data. There are no validated model results, and none are reported.**
