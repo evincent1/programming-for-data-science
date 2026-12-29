@@ -9,6 +9,13 @@ Graduate academic team project (University of North Florida, team of three) on m
 
 **Academic integrity:** this repository holds no assignment instructions, provided datasets, faculty templates, graded solutions or peers' names. Code and demo charts here are a **synthetic-data demonstration** of the techniques, written for this portfolio. They are not the submitted notebook or its results. Observations described in the presentation come from the original team analysis; its charts were recreated with synthetic data.
 
+## Project background and contributions
+Originally developed as a collaborative graduate academic project at the University of North Florida.
+
+I served as the primary technical contributor, developing the majority of the Python code and analytical implementation. My teammates primarily supported presentation development and delivery.
+
+This repository showcases my technical contributions and is maintained for professional portfolio and educational purposes.
+
 ## Technologies used in the project
 Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, scikit-learn, XGBoost, PyTorch, DataCamp Workspace.
 
