@@ -1,11 +1,11 @@
 # Methodology
 
 ## Data preparation and cleaning
-Four sources: property expenses, occupancy, national CPI and the 10-year Treasury yield (course-provided, not shared).
+Four sources: property expenses, occupancy, national CPI and the 10-year Treasury yield (provided for the project, not shared).
 1. Reshape wide monthly columns to one row per property per month (`pandas.melt`).
 2. Standardize month, year and state codes.
 3. Join on property and month; check gaps and zeros.
-4. Zero and missing values in two sources were raised with the professor instead of being filled by guesswork.
+4. Zero and missing values in two sources were raised with faculty instead of being filled by guesswork.
 
 ## Exploratory analysis
 Location, size and occupancy comparisons, plus monthly trend. In the real analysis, leasable area was concentrated in a few states and occupancy varied little, so it explained little. Expenses were stored as negative numbers, so a falling trend line meant costs were growing; the notebook summary read it the other way.

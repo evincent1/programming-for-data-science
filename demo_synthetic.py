@@ -1,5 +1,5 @@
 """Synthetic-data demonstration of techniques used in the project.
-No course data, instructions or assignment solution is included. All numbers are generated."""
+No provided data, assignment instructions or solutions are included. All numbers are generated."""
 
 import matplotlib
 

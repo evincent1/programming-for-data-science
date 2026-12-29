@@ -5,9 +5,9 @@
 | Academic project | Academic, with a runnable demo | Synthetic only | Not approved: awaiting academic and teammate permission |
 
 ## Overview and objectives
-Graduate team project (University of North Florida, Spring 2025, team of three) on monthly operating expenses across a portfolio of retail properties. Questions: how do location, size and occupancy relate to expenses; is there seasonality; can economic indicators help forecast?
+Graduate academic team project (University of North Florida, team of three) on monthly operating expenses across a portfolio of retail properties. Questions: how do location, size and occupancy relate to expenses; is there seasonality; can economic indicators help forecast?
 
-**Academic integrity:** this repository holds no course instructions, course data, professor templates, assignment solution or classmates' names. Code and demo charts here are a **synthetic-data demonstration** of the techniques, written for this portfolio. They are not the submitted notebook or its results. Observations described in the presentation come from the original team analysis; its charts were recreated with synthetic data.
+**Academic integrity:** this repository holds no assignment instructions, provided datasets, faculty templates, graded solutions or peers' names. Code and demo charts here are a **synthetic-data demonstration** of the techniques, written for this portfolio. They are not the submitted notebook or its results. Observations described in the presentation come from the original team analysis; its charts were recreated with synthetic data.
 
 ## Technologies used in the project
 Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, scikit-learn, XGBoost, PyTorch, DataCamp Workspace.
@@ -15,7 +15,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, scikit-learn, X
 ## My contributions, AI assistance and team attribution
 - **Me:** led the majority of coding and technical development; imported and reshaped the four data sources; location, size and occupancy analysis; seasonality hypothesis and trend analysis; forecast setup and three model prototypes; revisions after feedback.
 - **Team:** a teammate also imported and merged data and built economic indicator regressions; time series visuals and conclusions were created and reviewed jointly.
-- **AI:** used as a development partner. I implemented the code and interpreted results. Some forecasting and chart code followed class templates.
+- **AI:** used as a development partner. I implemented the code and interpreted results. Some forecasting and chart code followed faculty-provided templates.
 
 ## Technical evidence
 | File | What it is |
