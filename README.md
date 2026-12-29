@@ -20,7 +20,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, scikit-learn, X
 ## Technical evidence
 | File | What it is |
 |---|---|
-| [Executive presentation (PDF, 7 slides)](pds-executive-presentation.pdf) | Case study; charts use synthetic data |
+| [Presentation (PDF, 10 slides)](presentations/programming-for-data-science-presentation.pdf) | Case study on the approved template; charts use synthetic data |
 | [METHODOLOGY.md](METHODOLOGY.md) | Cleaning, exploration, modeling approach and its problems |
 | [demo_synthetic.py](demo_synthetic.py) | Runnable demo on generated data |
 | [synthetic-expense-by-state.png](synthetic-expense-by-state.png) | Demo output (synthetic) |
@@ -37,8 +37,6 @@ Tested with Python 3.13.
 - **The project's modeling cells ran on placeholder data. There are no validated model results, and none are reported.**
 - Check what AI-generated code actually runs on. Confirm units and signs before reading a trend. Keep one clean dataset end to end. Test "this looks off" against a baseline.
 
-## Links
-- [Executive presentation (7 slides, Canva)](https://canva.link/ju39i1ekople7ix)
 
 ---
 Maintained by Eryka Vincent, MSHI, PMP®. Private repository: restricted-access technical evidence.
@@ -46,4 +44,4 @@ This documentation was organized with AI assistance (Claude) in December 2026 fr
 
 ## Presentation files
 
-[PowerPoint](presentations/pds-executive-presentation.pptx) | [PDF](presentations/pds-executive-presentation.pdf) | [Folder](presentations/)
+[PowerPoint](presentations/programming-for-data-science-presentation.pptx) | [PDF](presentations/programming-for-data-science-presentation.pdf) | [Folder](presentations/)
