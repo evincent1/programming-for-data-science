@@ -5,7 +5,7 @@
 | Academic project | Academic, with a runnable demo | Synthetic only | Not approved: awaiting academic and teammate permission |
 
 ## Overview and objectives
-Graduate team project (COP 6284, University of North Florida, Spring 2025, team of three) on monthly operating expenses across a portfolio of retail properties. Questions: how do location, size and occupancy relate to expenses; is there seasonality; can economic indicators help forecast?
+Graduate team project (University of North Florida, Spring 2025, team of three) on monthly operating expenses across a portfolio of retail properties. Questions: how do location, size and occupancy relate to expenses; is there seasonality; can economic indicators help forecast?
 
 **Academic integrity:** this repository holds no course instructions, course data, professor templates, assignment solution or classmates' names. Code and demo charts here are a **synthetic-data demonstration** of the techniques, written for this portfolio. They are not the submitted notebook or its results. Observations described in the presentation come from the original team analysis; its charts were recreated with synthetic data.
 
